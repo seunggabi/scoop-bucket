@@ -1,5 +1,5 @@
 {
-    "version": "1.9.0",
+    "version": "1.10.0",
     "description": "KakaoTalk for Windows as a CLI and MCP server for AI agents, with allowlisted rooms and send limits",
     "homepage": "https://github.com/seunggabi/agent-kakao",
     "license": "MIT",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/seunggabi/agent-kakao/releases/download/v1.9.0/agent-kakao.exe",
-            "hash": "b01a01f8862f38bc193d5c02dfd844d679e53db77413abb9b1fc2f927fce67f9"
+            "url": "https://github.com/seunggabi/agent-kakao/releases/download/v1.10.0/agent-kakao.exe",
+            "hash": "20c9b01c9bf9d557e5b6343ab37773fa77fc428a2b62f6523961fe8117095faa"
         }
     },
     "bin": "agent-kakao.exe",
